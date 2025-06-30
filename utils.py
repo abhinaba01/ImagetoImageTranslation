@@ -195,10 +195,7 @@ class LambdaLR:
     decay_start_epoch : int
         epoch from which learning rate decay should start
 
-    Methods
-    -------
-    step(epoch):
-        Calculates the multiplicative factor for the learning rate based on the current epoch.
+ 
     """
     def __init__(self, n_epochs, offset, decay_start_epoch):
         """
